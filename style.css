@@ -1,0 +1,118 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px;
+  background: #f0f2f5;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #4e2b5e;
+  margin-bottom: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #7c4399;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #572f61;
+}
+
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select, textarea, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  flex: 1;
+  min-width: 200px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background: #b56dde;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+}
+
+.lista li {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #ecf0f1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lista li button {
+  background: #e74c3c;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.lista li button:hover {
+  background: #c0392b;
+}
+
+.output-box {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px dashed #aaa;
+  border-radius: 8px;
+  min-height: 50px;
+  background: #fafafa;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #27ae60;
+  margin-top: 10px;
+}

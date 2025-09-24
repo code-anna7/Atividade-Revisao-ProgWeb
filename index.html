@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Atividade - Revisão  </h1>
+
+  <!-- Questão 1 -->
+  <section>
+    <h2>1. Criar elementos HTML dinamicamente</h2>
+    <div class="input-group">
+      <select id="elemento" onchange="atualizarInputs()">
+        <option value="p">Parágrafo</option>
+        <option value="ul">Lista</option>
+        <option value="a">Link</option>
+        <option value="table">Tabela</option>
+      </select>
+    </div>
+
+    <div id="inputs-dinamicos" class="input-group">
+    </div>
+
+    <button onclick="criarElemento()">Criar</button>
+    <div id="container1" class="output-box"></div>
+  </section>
+
+  <hr>
+
+  <!-- Questão 2 -->
+  <section>
+    <h2>2. Eventos na página</h2>
+    <div class="input-group">
+      <input type="text" id="nome" placeholder="Digite seu nome">
+      <button onclick="mostrarNome()">Mostrar Nome</button>
+    </div>
+    <p id="resultado" class="highlight"></p>
+  </section>
+
+  <hr>
+
+  <!-- Questão 3 -->
+  <section>
+    <h2>3. Carrinho de compras</h2>
+    <h3>Produtos disponíveis</h3>
+    <ul id="produtos" class="lista"></ul>
+
+    <h3>Seu carrinho</h3>
+    <ul id="carrinho" class="lista"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
